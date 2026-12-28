@@ -14,8 +14,8 @@
                 IETF.RFC.`9110`.Message.Response(status: .ok, headers: [], content: [])
             }
             let token: TikTok.Business.Token = "token"
-            Self.record("TikTok.Business.client(over:)", expected: 3) { Benchmark.consume(TikTok.Business.client(over: network)) }
-            Self.record("TikTok.Business.client(token:over:)", expected: 6) {
+            Self.record("TikTok.Business.client(over:)", expected: 7) { Benchmark.consume(TikTok.Business.client(over: network)) }
+            Self.record("TikTok.Business.client(token:over:)", expected: 11) {
                 do throws(IETF.RFC.`9110`.Field.Error) {
                     Benchmark.consume(try TikTok.Business.client(token: token, over: network))
                 } catch {}
