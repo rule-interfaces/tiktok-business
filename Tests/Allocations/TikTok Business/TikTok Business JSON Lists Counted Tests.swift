@@ -16,8 +16,8 @@
             let step = TikTok.Business.Path(api).ad.aco
             Self.record(
                 "TikTok.Business.Path.Ad.Aco.get(advertiserId:adgroupIds:excludeFieldTypesInResponse:)",
-                within: { Benchmark.consume(try? await api.ad.aco.get(TikTokBusinessContracts1.Ad.Aco.Request.GetQuery(advertiserId: "7", adgroupIds: adgroupIds))) },
-                { Benchmark.consume(try? await step.get(advertiserId: "7", adgroupIds: adgroupIds)) }
+                within: { do { Benchmark.consume(try await api.ad.aco.get(TikTokBusinessContracts1.Ad.Aco.Request.GetQuery(advertiserId: "7", adgroupIds: adgroupIds))) } catch {} },
+                { do { Benchmark.consume(try await step.get(advertiserId: "7", adgroupIds: adgroupIds)) } catch {} }
             )
         }
 
@@ -28,8 +28,8 @@
             let step = TikTok.Business.Path(api).advertiser
             Self.record(
                 "TikTok.Business.Path.Advertiser.info(advertiserIds:fields:)",
-                within: { Benchmark.consume(try? await api.advertiser.info(TikTokBusinessContracts1.Advertiser.Request.InfoQuery(advertiserIds: advertiserIds))) },
-                { Benchmark.consume(try? await step.info(advertiserIds: advertiserIds)) }
+                within: { do { Benchmark.consume(try await api.advertiser.info(TikTokBusinessContracts1.Advertiser.Request.InfoQuery(advertiserIds: advertiserIds))) } catch {} },
+                { do { Benchmark.consume(try await step.info(advertiserIds: advertiserIds)) } catch {} }
             )
         }
 
@@ -41,8 +41,8 @@
             let step = TikTok.Business.Path(api).bc.member
             Self.record(
                 "TikTok.Business.Path.Bc.Member.invite(assetIds:bcId:emails:advertiserRole:extUserRole:userRole:)",
-                within: { Benchmark.consume(try? await api.bc.member.invite(TikTokBusinessContracts1.Bc.Member.Request.Invite(assetIds: assetIds, bcId: "7", emails: emails))) },
-                { Benchmark.consume(try? await step.invite(assetIds: assetIds, bcId: "7", emails: emails)) }
+                within: { do { Benchmark.consume(try await api.bc.member.invite(TikTokBusinessContracts1.Bc.Member.Request.Invite(assetIds: assetIds, bcId: "7", emails: emails))) } catch {} },
+                { do { Benchmark.consume(try await step.invite(assetIds: assetIds, bcId: "7", emails: emails)) } catch {} }
             )
         }
 
@@ -53,8 +53,12 @@
             let step = TikTok.Business.Path(api).campaign.gmvMax.session
             Self.record(
                 "TikTok.Business.Path.Campaign.GmvMax.Session.get(advertiserId:sessionIds:)",
-                within: { Benchmark.consume(try? await api.campaign.gmvMax.session.get(TikTokBusinessContracts1.Campaign.GmvMax.Session.Request.GetQuery(advertiserId: "7", sessionIds: sessionIds))) },
-                { Benchmark.consume(try? await step.get(advertiserId: "7", sessionIds: sessionIds)) }
+                within: {
+                    do {
+                        Benchmark.consume(try await api.campaign.gmvMax.session.get(TikTokBusinessContracts1.Campaign.GmvMax.Session.Request.GetQuery(advertiserId: "7", sessionIds: sessionIds)))
+                    } catch {}
+                },
+                { do { Benchmark.consume(try await step.get(advertiserId: "7", sessionIds: sessionIds)) } catch {} }
             )
         }
 
@@ -65,8 +69,8 @@
             let step = TikTok.Business.Path(api).file.image.ad
             Self.record(
                 "TikTok.Business.Path.File.Image.Ad.info(advertiserId:imageIds:)",
-                within: { Benchmark.consume(try? await api.file.image.ad.info(TikTokBusinessContracts1.File.Image.Ad.Request.InfoQuery(advertiserId: "7", imageIds: imageIds))) },
-                { Benchmark.consume(try? await step.info(advertiserId: "7", imageIds: imageIds)) }
+                within: { do { Benchmark.consume(try await api.file.image.ad.info(TikTokBusinessContracts1.File.Image.Ad.Request.InfoQuery(advertiserId: "7", imageIds: imageIds))) } catch {} },
+                { do { Benchmark.consume(try await step.info(advertiserId: "7", imageIds: imageIds)) } catch {} }
             )
         }
 
@@ -77,8 +81,8 @@
             let step = TikTok.Business.Path(api).file.video.ad
             Self.record(
                 "TikTok.Business.Path.File.Video.Ad.info(advertiserId:videoIds:)",
-                within: { Benchmark.consume(try? await api.file.video.ad.info(TikTokBusinessContracts1.File.Video.Ad.Request.InfoQuery(advertiserId: "7", videoIds: videoIds))) },
-                { Benchmark.consume(try? await step.info(advertiserId: "7", videoIds: videoIds)) }
+                within: { do { Benchmark.consume(try await api.file.video.ad.info(TikTokBusinessContracts1.File.Video.Ad.Request.InfoQuery(advertiserId: "7", videoIds: videoIds))) } catch {} },
+                { do { Benchmark.consume(try await step.info(advertiserId: "7", videoIds: videoIds)) } catch {} }
             )
         }
 
@@ -90,8 +94,12 @@
             let step = TikTok.Business.Path(api).pixel.event
             Self.record(
                 "TikTok.Business.Path.Pixel.Event.stats(advertiserId:pixelIds:dateRange:)",
-                within: { Benchmark.consume(try? await api.pixel.event.stats(TikTokBusinessContracts1.Pixel.Event.Request.StatsQuery(advertiserId: "7", pixelIds: pixelIds, dateRange: dateRange))) },
-                { Benchmark.consume(try? await step.stats(advertiserId: "7", pixelIds: pixelIds, dateRange: dateRange)) }
+                within: {
+                    do {
+                        Benchmark.consume(try await api.pixel.event.stats(TikTokBusinessContracts1.Pixel.Event.Request.StatsQuery(advertiserId: "7", pixelIds: pixelIds, dateRange: dateRange)))
+                    } catch {}
+                },
+                { do { Benchmark.consume(try await step.stats(advertiserId: "7", pixelIds: pixelIds, dateRange: dateRange)) } catch {} }
             )
         }
 
@@ -102,8 +110,10 @@
             let step = TikTok.Business.Path(api).tool
             Self.record(
                 "TikTok.Business.Path.Tool.region(advertiserId:placements:objectiveType:promotionTargetType:operatingSystem:brandSafetyType:brandSafetyPartner:levelRange:rfCampaignType:)",
-                within: { Benchmark.consume(try? await api.tool.region(TikTokBusinessContracts1.Tool.Request.RegionQuery(advertiserId: "7", placements: placements, objectiveType: "7"))) },
-                { Benchmark.consume(try? await step.region(advertiserId: "7", placements: placements, objectiveType: "7")) }
+                within: {
+                    do { Benchmark.consume(try await api.tool.region(TikTokBusinessContracts1.Tool.Request.RegionQuery(advertiserId: "7", placements: placements, objectiveType: "7"))) } catch {}
+                },
+                { do { Benchmark.consume(try await step.region(advertiserId: "7", placements: placements, objectiveType: "7")) } catch {} }
             )
         }
 
@@ -117,13 +127,15 @@
             Self.record(
                 "TikTok.Business.Path.Tool.vboStatus(advertiserId:objectiveType:promotionType:placements:pixelId:appId:optimizationEvent:ios14QuotaType:appPromotionType:storeId:campaignAppProfilePageState:isSmartPerformanceCampaign:budgetOptimizeOn:campaignType:isAdvancedDedicatedCampaign:disableSkanCampaign:bidAlignType:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.tool.vboStatus(
-                            TikTokBusinessContracts1.Tool.Request.VboStatusQuery(advertiserId: "7", objectiveType: objectiveType, promotionType: promotionType, placements: placements)
+                    do {
+                        Benchmark.consume(
+                            try await api.tool.vboStatus(
+                                TikTokBusinessContracts1.Tool.Request.VboStatusQuery(advertiserId: "7", objectiveType: objectiveType, promotionType: promotionType, placements: placements)
+                            )
                         )
-                    )
+                    } catch {}
                 },
-                { Benchmark.consume(try? await step.vboStatus(advertiserId: "7", objectiveType: objectiveType, promotionType: promotionType, placements: placements)) }
+                { do { Benchmark.consume(try await step.vboStatus(advertiserId: "7", objectiveType: objectiveType, promotionType: promotionType, placements: placements)) } catch {} }
             )
         }
 
@@ -135,9 +147,11 @@
             Self.record(
                 "TikTok.Business.Path.Tool.ContextualTag.info(advertiserId:contextualTagIds:)",
                 within: {
-                    Benchmark.consume(try? await api.tool.contextualTag.info(TikTokBusinessContracts1.Tool.ContextualTag.Request.InfoQuery(advertiserId: "7", contextualTagIds: contextualTagIds)))
+                    do {
+                        Benchmark.consume(try await api.tool.contextualTag.info(TikTokBusinessContracts1.Tool.ContextualTag.Request.InfoQuery(advertiserId: "7", contextualTagIds: contextualTagIds)))
+                    } catch {}
                 },
-                { Benchmark.consume(try? await step.info(advertiserId: "7", contextualTagIds: contextualTagIds)) }
+                { do { Benchmark.consume(try await step.info(advertiserId: "7", contextualTagIds: contextualTagIds)) } catch {} }
             )
         }
 
@@ -148,8 +162,8 @@
             let step = TikTok.Business.Path(api).tool.hashtag
             Self.record(
                 "TikTok.Business.Path.Tool.Hashtag.get(advertiserId:keywordIds:)",
-                within: { Benchmark.consume(try? await api.tool.hashtag.get(TikTokBusinessContracts1.Tool.Hashtag.Request.GetQuery(advertiserId: "7", keywordIds: keywordIds))) },
-                { Benchmark.consume(try? await step.get(advertiserId: "7", keywordIds: keywordIds)) }
+                within: { do { Benchmark.consume(try await api.tool.hashtag.get(TikTokBusinessContracts1.Tool.Hashtag.Request.GetQuery(advertiserId: "7", keywordIds: keywordIds))) } catch {} },
+                { do { Benchmark.consume(try await step.get(advertiserId: "7", keywordIds: keywordIds)) } catch {} }
             )
         }
 
@@ -160,8 +174,10 @@
             let step = TikTok.Business.Path(api).tool.hashtag
             Self.record(
                 "TikTok.Business.Path.Tool.Hashtag.recommend(advertiserId:keywords:operator:)",
-                within: { Benchmark.consume(try? await api.tool.hashtag.recommend(TikTokBusinessContracts1.Tool.Hashtag.Request.RecommendQuery(advertiserId: "7", keywords: keywords))) },
-                { Benchmark.consume(try? await step.recommend(advertiserId: "7", keywords: keywords)) }
+                within: {
+                    do { Benchmark.consume(try await api.tool.hashtag.recommend(TikTokBusinessContracts1.Tool.Hashtag.Request.RecommendQuery(advertiserId: "7", keywords: keywords))) } catch {}
+                },
+                { do { Benchmark.consume(try await step.recommend(advertiserId: "7", keywords: keywords)) } catch {} }
             )
         }
 
@@ -172,8 +188,10 @@
             let step = TikTok.Business.Path(api).tool.targeting
             Self.record(
                 "TikTok.Business.Path.Tool.Targeting.list(advertiserId:locationIds:)",
-                within: { Benchmark.consume(try? await api.tool.targeting.list(TikTokBusinessContracts1.Tool.Targeting.Request.ListQuery(advertiserId: "7", locationIds: locationIds))) },
-                { Benchmark.consume(try? await step.list(advertiserId: "7", locationIds: locationIds)) }
+                within: {
+                    do { Benchmark.consume(try await api.tool.targeting.list(TikTokBusinessContracts1.Tool.Targeting.Request.ListQuery(advertiserId: "7", locationIds: locationIds))) } catch {}
+                },
+                { do { Benchmark.consume(try await step.list(advertiserId: "7", locationIds: locationIds)) } catch {} }
             )
         }
 
@@ -184,8 +202,8 @@
             let step = TikTok.Business.Path(api).blockedword
             Self.record(
                 "TikTok.Business.Path.Blockedword.check(advertiserId:blockedWords:)",
-                within: { Benchmark.consume(try? await api.blockedword.check(TikTokBusinessContracts2.Blockedword.Request.CheckQuery(advertiserId: "7", blockedWords: blockedWords))) },
-                { Benchmark.consume(try? await step.check(advertiserId: "7", blockedWords: blockedWords)) }
+                within: { do { Benchmark.consume(try await api.blockedword.check(TikTokBusinessContracts2.Blockedword.Request.CheckQuery(advertiserId: "7", blockedWords: blockedWords))) } catch {} },
+                { do { Benchmark.consume(try await step.check(advertiserId: "7", blockedWords: blockedWords)) } catch {} }
             )
         }
 
@@ -197,9 +215,11 @@
             Self.record(
                 "TikTok.Business.Path.Dmp.CustomAudience.get(advertiserId:customAudienceIds:historySize:)",
                 within: {
-                    Benchmark.consume(try? await api.dmp.customAudience.get(TikTokBusinessContracts2.Dmp.CustomAudience.Request.GetQuery(advertiserId: "7", customAudienceIds: customAudienceIds)))
+                    do {
+                        Benchmark.consume(try await api.dmp.customAudience.get(TikTokBusinessContracts2.Dmp.CustomAudience.Request.GetQuery(advertiserId: "7", customAudienceIds: customAudienceIds)))
+                    } catch {}
                 },
-                { Benchmark.consume(try? await step.get(advertiserId: "7", customAudienceIds: customAudienceIds)) }
+                { do { Benchmark.consume(try await step.get(advertiserId: "7", customAudienceIds: customAudienceIds)) } catch {} }
             )
         }
 
@@ -211,11 +231,15 @@
             Self.record(
                 "TikTok.Business.Path.Dmp.CustomAudience.Apply.log(advertiserId:customAudienceIds:page:pageSize:timezone:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.dmp.customAudience.apply.log(TikTokBusinessContracts2.Dmp.CustomAudience.Apply.RequestValues.LogQuery(advertiserId: "7", customAudienceIds: customAudienceIds))
-                    )
+                    do {
+                        Benchmark.consume(
+                            try await api.dmp.customAudience.apply.log(
+                                TikTokBusinessContracts2.Dmp.CustomAudience.Apply.RequestValues.LogQuery(advertiserId: "7", customAudienceIds: customAudienceIds)
+                            )
+                        )
+                    } catch {}
                 },
-                { Benchmark.consume(try? await step.log(advertiserId: "7", customAudienceIds: customAudienceIds)) }
+                { do { Benchmark.consume(try await step.log(advertiserId: "7", customAudienceIds: customAudienceIds)) } catch {} }
             )
         }
 
@@ -227,13 +251,15 @@
             Self.record(
                 "TikTok.Business.Path.GmvMax.CustomAnchorVideoList.get(advertiserId:campaignCustomAnchorVideoId:customAnchorVideoList:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.gmvMax.customAnchorVideoList.get(
-                            TikTokBusinessContracts2.GmvMax.CustomAnchorVideoList.Request.GetQuery(advertiserId: 7, campaignCustomAnchorVideoId: 7, customAnchorVideoList: customAnchorVideoList)
+                    do {
+                        Benchmark.consume(
+                            try await api.gmvMax.customAnchorVideoList.get(
+                                TikTokBusinessContracts2.GmvMax.CustomAnchorVideoList.Request.GetQuery(advertiserId: 7, campaignCustomAnchorVideoId: 7, customAnchorVideoList: customAnchorVideoList)
+                            )
                         )
-                    )
+                    } catch {}
                 },
-                { Benchmark.consume(try? await step.get(advertiserId: 7, campaignCustomAnchorVideoId: 7, customAnchorVideoList: customAnchorVideoList)) }
+                { do { Benchmark.consume(try await step.get(advertiserId: 7, campaignCustomAnchorVideoId: 7, customAnchorVideoList: customAnchorVideoList)) } catch {} }
             )
         }
 
@@ -246,13 +272,15 @@
             Self.record(
                 "TikTok.Business.Path.GmvMax.OccupiedCustomShopAds.list(advertiserId:storeId:assetIds:occupiedAssetType:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.gmvMax.occupiedCustomShopAds.list(
-                            TikTokBusinessContracts2.GmvMax.OccupiedCustomShopAds.Request.ListQuery(advertiserId: "7", storeId: "7", assetIds: assetIds, occupiedAssetType: occupiedAssetType)
+                    do {
+                        Benchmark.consume(
+                            try await api.gmvMax.occupiedCustomShopAds.list(
+                                TikTokBusinessContracts2.GmvMax.OccupiedCustomShopAds.Request.ListQuery(advertiserId: "7", storeId: "7", assetIds: assetIds, occupiedAssetType: occupiedAssetType)
+                            )
                         )
-                    )
+                    } catch {}
                 },
-                { Benchmark.consume(try? await step.list(advertiserId: "7", storeId: "7", assetIds: assetIds, occupiedAssetType: occupiedAssetType)) }
+                { do { Benchmark.consume(try await step.list(advertiserId: "7", storeId: "7", assetIds: assetIds, occupiedAssetType: occupiedAssetType)) } catch {} }
             )
         }
 
@@ -266,13 +294,15 @@
             Self.record(
                 "TikTok.Business.Path.GmvMax.Report.get(advertiserId:storeIds:dimensions:metrics:startDate:endDate:enableTotalMetrics:filtering:sortField:sortType:page:pageSize:contextInfo:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.gmvMax.report.get(
-                            TikTokBusinessContracts2.GmvMax.Report.Request.GetQuery(advertiserId: "7", storeIds: storeIds, dimensions: dimensions, metrics: metrics, startDate: "7", endDate: "7")
+                    do {
+                        Benchmark.consume(
+                            try await api.gmvMax.report.get(
+                                TikTokBusinessContracts2.GmvMax.Report.Request.GetQuery(advertiserId: "7", storeIds: storeIds, dimensions: dimensions, metrics: metrics, startDate: "7", endDate: "7")
+                            )
                         )
-                    )
+                    } catch {}
                 },
-                { Benchmark.consume(try? await step.get(advertiserId: "7", storeIds: storeIds, dimensions: dimensions, metrics: metrics, startDate: "7", endDate: "7")) }
+                { do { Benchmark.consume(try await step.get(advertiserId: "7", storeIds: storeIds, dimensions: dimensions, metrics: metrics, startDate: "7", endDate: "7")) } catch {} }
             )
         }
 
@@ -283,8 +313,8 @@
             let step = TikTok.Business.Path(api).optimizer.rule
             Self.record(
                 "TikTok.Business.Path.Optimizer.Rule.get(advertiserId:ruleIds:)",
-                within: { Benchmark.consume(try? await api.optimizer.rule.get(TikTokBusinessContracts2.Optimizer.Rule.Request.GetQuery(advertiserId: "7", ruleIds: ruleIds))) },
-                { Benchmark.consume(try? await step.get(advertiserId: "7", ruleIds: ruleIds)) }
+                within: { do { Benchmark.consume(try await api.optimizer.rule.get(TikTokBusinessContracts2.Optimizer.Rule.Request.GetQuery(advertiserId: "7", ruleIds: ruleIds))) } catch {} },
+                { do { Benchmark.consume(try await step.get(advertiserId: "7", ruleIds: ruleIds)) } catch {} }
             )
         }
 
@@ -295,8 +325,12 @@
             let step = TikTok.Business.Path(api).optimizer.rule.result
             Self.record(
                 "TikTok.Business.Path.Optimizer.Rule.Result.get(advertiserId:resultDetail:lang:)",
-                within: { Benchmark.consume(try? await api.optimizer.rule.result.get(TikTokBusinessContracts2.Optimizer.Rule.Result.Request.GetQuery(advertiserId: "7", resultDetail: resultDetail))) },
-                { Benchmark.consume(try? await step.get(advertiserId: "7", resultDetail: resultDetail)) }
+                within: {
+                    do {
+                        Benchmark.consume(try await api.optimizer.rule.result.get(TikTokBusinessContracts2.Optimizer.Rule.Result.Request.GetQuery(advertiserId: "7", resultDetail: resultDetail)))
+                    } catch {}
+                },
+                { do { Benchmark.consume(try await step.get(advertiserId: "7", resultDetail: resultDetail)) } catch {} }
             )
         }
 
@@ -307,8 +341,12 @@
             let step = TikTok.Business.Path(api).smartPlus.ad
             Self.record(
                 "TikTok.Business.Path.SmartPlus.Ad.reviewInfo(advertiserId:smartPlusAdIds:extraInfoSetting:lang:contextInfo:)",
-                within: { Benchmark.consume(try? await api.smartPlus.ad.reviewInfo(TikTokBusinessContracts3.SmartPlus.Ad.Request.ReviewInfoQuery(advertiserId: "7", smartPlusAdIds: smartPlusAdIds))) },
-                { Benchmark.consume(try? await step.reviewInfo(advertiserId: "7", smartPlusAdIds: smartPlusAdIds)) }
+                within: {
+                    do {
+                        Benchmark.consume(try await api.smartPlus.ad.reviewInfo(TikTokBusinessContracts3.SmartPlus.Ad.Request.ReviewInfoQuery(advertiserId: "7", smartPlusAdIds: smartPlusAdIds)))
+                    } catch {}
+                },
+                { do { Benchmark.consume(try await step.reviewInfo(advertiserId: "7", smartPlusAdIds: smartPlusAdIds)) } catch {} }
             )
         }
 
@@ -322,13 +360,15 @@
             Self.record(
                 "TikTok.Business.Path.SmartPlus.MaterialReport.breakdown(advertiserId:dimensions:startDate:endDate:metrics:filtering:sortField:sortType:page:pageSize:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.smartPlus.materialReport.breakdown(
-                            TikTokBusinessContracts3.SmartPlus.MaterialReport.Request.BreakdownQuery(advertiserId: "7", dimensions: dimensions, startDate: startDate, endDate: endDate)
+                    do {
+                        Benchmark.consume(
+                            try await api.smartPlus.materialReport.breakdown(
+                                TikTokBusinessContracts3.SmartPlus.MaterialReport.Request.BreakdownQuery(advertiserId: "7", dimensions: dimensions, startDate: startDate, endDate: endDate)
+                            )
                         )
-                    )
+                    } catch {}
                 },
-                { Benchmark.consume(try? await step.breakdown(advertiserId: "7", dimensions: dimensions, startDate: startDate, endDate: endDate)) }
+                { do { Benchmark.consume(try await step.breakdown(advertiserId: "7", dimensions: dimensions, startDate: startDate, endDate: endDate)) } catch {} }
             )
         }
 
@@ -340,11 +380,13 @@
             Self.record(
                 "TikTok.Business.Path.SmartPlus.MaterialReport.overview(advertiserId:dimensions:metrics:startDate:endDate:queryLifetime:filtering:sortField:sortType:page:pageSize:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.smartPlus.materialReport.overview(TikTokBusinessContracts3.SmartPlus.MaterialReport.Request.OverviewQuery(advertiserId: "7", dimensions: dimensions))
-                    )
+                    do {
+                        Benchmark.consume(
+                            try await api.smartPlus.materialReport.overview(TikTokBusinessContracts3.SmartPlus.MaterialReport.Request.OverviewQuery(advertiserId: "7", dimensions: dimensions))
+                        )
+                    } catch {}
                 },
-                { Benchmark.consume(try? await step.overview(advertiserId: "7", dimensions: dimensions)) }
+                { do { Benchmark.consume(try await step.overview(advertiserId: "7", dimensions: dimensions)) } catch {} }
             )
         }
 
@@ -356,11 +398,13 @@
             Self.record(
                 "TikTok.Business.Path.SmartPlus.Material.reviewInfo(advertiserId:adMaterialIds:extraInfoSetting:lang:contextInfo:)",
                 within: {
-                    Benchmark.consume(
-                        try? await api.smartPlus.material.reviewInfo(TikTokBusinessContracts3.SmartPlus.Material.Request.ReviewInfoQuery(advertiserId: "7", adMaterialIds: adMaterialIds))
-                    )
+                    do {
+                        Benchmark.consume(
+                            try await api.smartPlus.material.reviewInfo(TikTokBusinessContracts3.SmartPlus.Material.Request.ReviewInfoQuery(advertiserId: "7", adMaterialIds: adMaterialIds))
+                        )
+                    } catch {}
                 },
-                { Benchmark.consume(try? await step.reviewInfo(advertiserId: "7", adMaterialIds: adMaterialIds)) }
+                { do { Benchmark.consume(try await step.reviewInfo(advertiserId: "7", adMaterialIds: adMaterialIds)) } catch {} }
             )
         }
     }
