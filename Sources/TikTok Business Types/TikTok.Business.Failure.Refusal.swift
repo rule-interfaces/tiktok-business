@@ -8,7 +8,7 @@ public import TikTok
 
 extension TikTok.Business.Failure {
     @frozen public struct Refusal: Sendable {
-        public init(withinSuccess: Bool = true) {}
+        package init(withinSuccess: Bool = true) {}
     }
 }
 
