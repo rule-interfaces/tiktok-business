@@ -1,0 +1,815 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/adgroup_quota.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/adgroup_quota.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/advertiser_info.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/advertiser_info.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/advertiser_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/advertiser_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/app_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/app_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/app_info.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/app_info.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/app_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/app_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/app_optimization_event.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/app_optimization_event.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/app_optimization_event_retargeting.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/app_optimization_event_retargeting.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/app_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/app_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/audience_insight_overlap.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/audience_insight_overlap.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_account_transaction_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_account_transaction_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_admin_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_admin_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_admin_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_admin_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_assign.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_assign.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_group_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_group_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_group_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_group_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_group_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_group_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_group_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_group_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_group_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_group_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_member_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_member_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_partner_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_partner_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_asset_unassign.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_asset_unassign.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_balance_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_balance_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_billing_group_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_billing_group_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_billing_group_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_billing_group_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_billing_group_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_billing_group_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_image_upload.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_image_upload.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_invoice_unpaid_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_invoice_unpaid_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_member_assign.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_member_assign.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_member_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_member_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_member_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_member_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_member_invite.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_member_invite.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_member_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_member_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_partner_add.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_partner_add.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_partner_asset_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_partner_asset_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_partner_asset_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_partner_asset_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_partner_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_partner_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_partner_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_partner_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_pixel_link_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_pixel_link_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_pixel_link_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_pixel_link_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_pixel_transfer.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_pixel_transfer.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_transaction_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_transaction_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/bc_transfer.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/bc_transfer.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/blockedword_check.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/blockedword_check.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/blockedword_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/blockedword_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/blockedword_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/blockedword_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/blockedword_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/blockedword_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/blockedword_task_check.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/blockedword_task_check.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/blockedword_task_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/blockedword_task_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/blockedword_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/blockedword_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/campaign_gmv_max_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/campaign_gmv_max_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/campaign_gmv_max_info.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/campaign_gmv_max_info.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/campaign_gmv_max_session_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/campaign_gmv_max_session_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/campaign_gmv_max_session_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/campaign_gmv_max_session_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/campaign_gmv_max_session_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/campaign_gmv_max_session_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/campaign_gmv_max_session_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/campaign_gmv_max_session_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/campaign_gmv_max_session_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/campaign_gmv_max_session_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/campaign_gmv_max_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/campaign_gmv_max_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_available_country_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_available_country_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_capitalize.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_capitalize.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_eventsource_bind.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_eventsource_bind.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_eventsource_bind_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_eventsource_bind_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_eventsource_unbind.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_eventsource_unbind.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_feed_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_feed_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_feed_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_feed_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_feed_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_feed_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_feed_log.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_feed_log.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_feed_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_feed_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_lexicon_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_lexicon_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_location_currency_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_location_currency_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_overview.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_overview.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_product_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_product_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_product_file.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_product_file.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_product_log.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_product_log.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_set_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_set_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_set_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_set_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_set_product_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_set_product_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_set_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_set_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_video_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_video_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_video_file.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_video_file.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/catalog_video_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/catalog_video_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/comment_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/comment_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/comment_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/comment_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/comment_post.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/comment_post.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/comment_reference.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/comment_reference.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/comment_status_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/comment_status_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/comment_task_check.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/comment_task_check.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/comment_task_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/comment_task_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/creative_asset_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/creative_asset_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/creative_asset_share.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/creative_asset_share.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/creative_image_edit.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/creative_image_edit.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/creative_portfolio_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/creative_portfolio_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/creative_portfolio_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/creative_portfolio_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/creative_portfolio_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/creative_portfolio_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/creative_shareable_link_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/creative_shareable_link_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/creative_smart_text_generate.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/creative_smart_text_generate.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/discovery_detail.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/discovery_detail.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/discovery_trending_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/discovery_trending_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_apply.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_apply.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_apply_log.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_apply_log.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_file_upload.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_file_upload.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_lookalike_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_lookalike_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_lookalike_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_lookalike_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_rule_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_rule_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_share.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_share.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_share_cancel.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_share_cancel.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_share_log.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_share_log.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_custom_audience_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_custom_audience_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_saved_audience_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_saved_audience_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_saved_audience_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_saved_audience_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/dmp_saved_audience_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/dmp_saved_audience_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/gmv_max_bid_recommend.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/gmv_max_bid_recommend.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/gmv_max_custom_anchor_video_list_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/gmv_max_custom_anchor_video_list_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/gmv_max_exclusive_authorization_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/gmv_max_exclusive_authorization_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/gmv_max_exclusive_authorization_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/gmv_max_exclusive_authorization_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/gmv_max_identity_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/gmv_max_identity_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/gmv_max_occupied_custom_shop_ads_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/gmv_max_occupied_custom_shop_ads_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/gmv_max_report_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/gmv_max_report_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/gmv_max_store_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/gmv_max_store_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/gmv_max_store_shop_ad_usage_check.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/gmv_max_store_shop_ad_usage_check.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/gmv_max_video_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/gmv_max_video_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/offline_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/offline_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/offline_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/offline_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/offline_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/offline_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/offline_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/offline_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/optimizer_rule_batch_bind.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/optimizer_rule_batch_bind.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/optimizer_rule_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/optimizer_rule_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/optimizer_rule_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/optimizer_rule_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/optimizer_rule_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/optimizer_rule_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/optimizer_rule_result_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/optimizer_rule_result_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/optimizer_rule_result_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/optimizer_rule_result_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/optimizer_rule_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/optimizer_rule_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/pangle_audience_package_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/pangle_audience_package_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/pangle_block_list_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/pangle_block_list_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/pangle_block_list_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/pangle_block_list_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/pixel_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/pixel_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/pixel_event_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/pixel_event_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/pixel_event_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/pixel_event_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/pixel_event_stats.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/pixel_event_stats.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/pixel_event_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/pixel_event_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/pixel_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/pixel_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/pixel_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/pixel_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/playable_delete.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/playable_delete.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/playable_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/playable_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/playable_save.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/playable_save.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/playable_upload.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/playable_upload.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/playable_validate.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/playable_validate.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/report_integrated_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/report_integrated_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/report_task_cancel.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/report_task_cancel.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/report_task_check.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/report_task_check.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/report_task_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/report_task_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/search_region.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/search_region.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_ad_appeal.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_ad_appeal.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_ad_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_ad_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_ad_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_ad_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_ad_material_status_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_ad_material_status_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_ad_review_info.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_ad_review_info.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_ad_status_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_ad_status_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_ad_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_ad_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_adgroup_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_adgroup_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_adgroup_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_adgroup_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_adgroup_status_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_adgroup_status_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_adgroup_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_adgroup_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_campaign_create.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_campaign_create.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_campaign_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_campaign_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_campaign_status_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_campaign_status_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_campaign_update.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_campaign_update.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_material_report_breakdown.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_material_report_breakdown.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_material_report_overview.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_material_report_overview.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/smart_plus_material_review_info.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/smart_plus_material_review_info.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/term_check.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/term_check.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/term_confirm.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/term_confirm.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/term_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/term_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_action_category.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_action_category.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_bid_recommend.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_bid_recommend.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_brand_safety_partner_authorize_status.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_brand_safety_partner_authorize_status.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_carrier.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_carrier.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_contextual_tag_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_contextual_tag_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_contextual_tag_info.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_contextual_tag_info.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_hashtag_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_hashtag_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_hashtag_recommend.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_hashtag_recommend.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_interest_keyword_get.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_interest_keyword_get.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_open_url.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_open_url.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_os_version.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_os_version.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_phone_region_code.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_phone_region_code.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_targeting_info.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_targeting_info.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_targeting_list.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_targeting_list.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_targeting_search.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_targeting_search.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_timezone.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_timezone.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_url_validate.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_url_validate.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/yml_files/tool_vbo_status.yml",
+    "file": "Tests/Fixtures/tiktok-business-api-sdk/tool_vbo_status.yml"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/tiktok/tiktok-business-api-sdk/main/LICENSE.md",
+    "file": "Tests/Fixtures/LICENSE",
+    "unchanged": true
+  }
+]

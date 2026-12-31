@@ -604,7 +604,7 @@ Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence),
 - The address where a user gives an app access, and the call that ends an access token (`/oauth2/revoke_token/`): TikTok's repository holds neither. TikTok shows the first in the settings of the app; `oauth2.accessToken(appId:authCode:secret:)` then trades the code it gives for a token.
 - TikTok's Organic API (accounts, mentions, creators), except the two `discovery` calls, and its Business Messaging API: TikTok publishes no description of them under an open licence.
 - The calls for leads. They are not in TikTok's repository.
-- What TikTok added after 27 February 2026, the date of the newest commit of that repository. Its documentation has moved on since.
+- What TikTok's description files do not hold and its SDKs did not hold on 27 February 2026. Its documentation may have moved on.
 - The types of what a reply holds. The descriptions give none, so `data` is JSON. For 162 of the 240 calls they do name its members: there `data` has a property for each name, whose value is JSON, and `additional` holds every other member. For the other 78 `data` is one JSON value, and for the token call it has `accessToken` and `refreshToken`.
 - A type for barcodes. `/catalog/product/delete/` takes lists of ids and no barcode: the field `gtin` stands only in TikTok's own rules for a list that its server fills in by itself.
 - Waiting and trying again after `limited`. TikTok's answer does not say how long to wait.
@@ -636,6 +636,6 @@ TikTok answers a refused call with status 200 and a code. Each is thrown as `Tik
 
 ### TikTok's descriptions
 
-The 202 files in `Tests/Fixtures/tiktok-business-api-sdk` are TikTok's own, copied unchanged from [tiktok/tiktok-business-api-sdk](https://github.com/tiktok/tiktok-business-api-sdk/tree/f809c396520df2d7b201a9ccc5378d822b728ed3/yml_files). They keep their own licence, the MIT License in `Tests/Fixtures/LICENSE`, Copyright 2023 TikTok Pte. Ltd. `Tests/Fixtures/sdk.json` describes 38 further calls, among them those that create campaigns, ad groups and ads; it was written for this package from the source of TikTok's SDKs in the same repository, under the same licence. The licences of this package cover only what we add. This package is independent of TikTok, which neither makes nor endorses it.
+The 202 files in `Tests/Fixtures/tiktok-business-api-sdk` are TikTok's own, copied unchanged from [tiktok/tiktok-business-api-sdk](https://github.com/tiktok/tiktok-business-api-sdk/tree/main/yml_files). They keep their own licence, the MIT License in `Tests/Fixtures/LICENSE`, Copyright 2023 TikTok Pte. Ltd. `Tests/Fixtures/sdk.json` describes 38 further calls, among them those that create campaigns, ad groups and ads; it was written for this package from the source of TikTok's SDKs in the same repository, under the same licence. The licences of this package cover only what we add. This package is independent of TikTok, which neither makes nor endorses it.
 
 `Tests/Fixtures/NOTICE.md` lists what is corrected and from which source. `swift run --traits Generator "TikTok Business Generator" generate --description Tests/Fixtures/sdk.json` writes the code again, and `coverage` in the place of `generate` lists what is missing.

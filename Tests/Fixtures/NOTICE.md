@@ -3,17 +3,20 @@
 ## TikTok's own files
 
 The 202 files in `tiktok-business-api-sdk` are TikTok's descriptions of its API for Business, copied from the folder
-`yml_files` of https://github.com/tiktok/tiktok-business-api-sdk at commit `f809c396520df2d7b201a9ccc5378d822b728ed3`
-(committed 27 February 2026). They were copied on 28 December 2026; that was then still the newest commit there.
-They are licensed under the MIT License, Copyright 2023 TikTok Pte. Ltd., the text of which is in `LICENSE`, unchanged from that commit.
+`yml_files` of https://github.com/tiktok/tiktok-business-api-sdk. The weekly update (`.github/workflows/update.yml`) copies them
+again, from the addresses in `source.json`, so the history of each file says when its copy was made. A file that TikTok
+adds there is not taken until it is named in `source.json` and in `profile.json`. They are licensed under the MIT
+License, Copyright 2023 TikTok Pte. Ltd., the text of which is in `LICENSE`, unchanged from `LICENSE.md` there; the
+update stops when that text changes.
 
-The files were not changed: each is byte-identical to the one at that commit.
+The files were not changed by us.
 
 ## The file written for this package
 
 `sdk.json` is not TikTok's. It was written for this package on 28 December 2026 and describes the 38 calls that stand in
 TikTok's three SDKs (Java, JavaScript, Python) and in none of its description files. Everything in it comes from the
-source of those SDKs, in the same repository at the same commit, under the same licence:
+source of those SDKs, in the same repository, under the same licence, as it was at commit
+`f809c396520df2d7b201a9ccc5378d822b728ed3` (27 February 2026):
 
 | In `sdk.json` | Source |
 |---|---|
