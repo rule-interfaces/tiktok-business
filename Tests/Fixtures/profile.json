@@ -1,4 +1,5 @@
 {
+  "description": "Tests/Fixtures/sdk.json",
   "namespace": "TikTok.Business",
   "module": "TikTok Business",
   "outer": "TikTok",
