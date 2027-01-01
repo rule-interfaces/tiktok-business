@@ -163,4 +163,21 @@ extension `TikTok.Business.API Tests` {
         #expect(!dumped.contains("hunter2"))
         #expect(!"\(token) \(request) \(query) \(reply)".contains("hunter2"))
     }
+
+    @Test
+    func `a call that gets no answer is unreachable`() async {
+        struct Offline: Swift.Error {}
+        let api = TikTok.Business.API(sending: { _ in throw Offline() })
+
+        await #expect(throws: TikTok.Business.Failure.unreachable) {
+            _ = try await TikTok.Business.Path(api).campaign.status.update(advertiserId: "7", campaignIds: ["1"], operationStatus: "DISABLE")
+        }
+    }
+
+    @Test
+    func `an answer that cannot be read is unreadable`() async {
+        await #expect(throws: TikTok.Business.Failure.unreadable) {
+            _ = try await Self.answering("not JSON").campaign.status.update(advertiserId: "7", campaignIds: ["1"], operationStatus: "DISABLE")
+        }
+    }
 }
