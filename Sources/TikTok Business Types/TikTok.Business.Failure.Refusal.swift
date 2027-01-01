@@ -70,14 +70,14 @@ extension TikTok.Business.Failure.Refusal: Coding {
             return
         }
         guard let explanation = output.explanation else { throw .unprintable }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try TikTok.Business.Failure.Explanation.coder.serialize(explanation, into: &text)
+            text = try TikTok.Business.Failure.Explanation.coder.serialize(explanation)
         } catch {
             throw .unprintable
         }
         buffer.status = .ok
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 
