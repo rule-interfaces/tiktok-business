@@ -3,7 +3,6 @@ public import Form_JSON
 public import IETF_RFC_3339
 public import JSON
 public import TikTok_Business_Contracts_1
-public import TikTok_Business_Types
 
 extension TikTok.Business.Path.Bc {
     public struct Transaction: Sendable {

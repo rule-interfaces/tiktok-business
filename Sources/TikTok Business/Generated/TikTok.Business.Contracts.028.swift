@@ -1,7 +1,6 @@
 public import Form_JSON
 public import JSON
 public import TikTok_Business_Contracts_1
-public import TikTok_Business_Types
 
 extension TikTok.Business.Path.Bc.Partner {
     public struct Asset: Sendable {

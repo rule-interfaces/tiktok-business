@@ -1,7 +1,6 @@
 public import Form_JSON
 public import JSON
 public import TikTok_Business_Contracts_2
-public import TikTok_Business_Types
 
 extension TikTok.Business.Path.Catalog {
     public struct Video: Sendable {

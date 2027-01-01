@@ -1,5 +1,4 @@
 public import TikTok_Business_Contracts_3
-public import TikTok_Business_Types
 
 extension TikTok.Business.Path.SmartPlus.Campaign {
     public struct Status: Sendable {

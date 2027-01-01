@@ -1,5 +1,4 @@
 public import TikTok_Business_Contracts_2
-public import TikTok_Business_Types
 
 extension TikTok.Business.Path {
     public struct Discovery: Sendable {

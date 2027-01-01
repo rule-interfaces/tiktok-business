@@ -1,5 +1,4 @@
 public import TikTok_Business_Contracts_1
-public import TikTok_Business_Types
 
 extension TikTok.Business.Path.Tool.BrandSafety.Partner {
     public struct Authorize: Sendable {

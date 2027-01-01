@@ -1,5 +1,4 @@
 public import TikTok_Business_Contracts_1
-public import TikTok_Business_Types
 
 extension TikTok.Business.Path.Ad {
     public struct Status: Sendable {

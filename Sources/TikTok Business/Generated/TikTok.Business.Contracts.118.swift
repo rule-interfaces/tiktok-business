@@ -2,7 +2,6 @@ public import Form_JSON
 public import JSON
 public import JSON_Decimal
 public import TikTok_Business_Contracts_3
-public import TikTok_Business_Types
 
 extension TikTok.Business.Path.SmartPlus {
     public struct Adgroup: Sendable {
