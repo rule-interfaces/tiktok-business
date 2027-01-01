@@ -2,7 +2,7 @@ public import IETF_RFC_9110
 public import TikTok
 
 extension TikTok.Business {
-    @frozen public struct Token: RawRepresentable, Hashable, Sendable {
+    @frozen public struct Token: RawRepresentable, Hashable {
         public let rawValue: String
 
         public init(rawValue: String) {
