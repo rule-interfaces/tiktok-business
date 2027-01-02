@@ -1,0 +1,3 @@
+# Notice
+
+The 202 files in `Tests/Fixtures/tiktok-business-api-sdk` are TikTok's own, copied unchanged from [tiktok/tiktok-business-api-sdk](https://github.com/tiktok/tiktok-business-api-sdk/tree/main/yml_files). They keep their own licence, the MIT License in `Tests/Fixtures/LICENSE`, Copyright 2023 TikTok Pte. Ltd. `Tests/Fixtures/sdk.json` describes 38 further calls, among them those that create campaigns, ad groups and ads; it was written for this package from the source of TikTok's SDKs in the same repository, under the same licence. The licences of this package cover only what we add. This package is independent of TikTok, which neither makes nor endorses it.
