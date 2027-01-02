@@ -12,18 +12,18 @@ import TikTok_Business_Test_Support
 
 extension `TikTok.Business.API Tests` {
     static func text(_ content: [Byte]?) -> Swift.String {
-        Swift::String(decoding: (content ?? []).map(\.bitPattern), as: UTF8.self)
+        Swift::String(decoding: content ?? [], as: UTF8.self)
     }
 
     static func json(_ text: Swift.String) throws -> JSON {
-        let bytes = text.utf8.map(Byte.init(bitPattern:))
+        let bytes = [Byte](utf8: text)
         return try JSON.coder.parse(bytes.span)
     }
 
     static func answering(_ body: Swift.String, _ status: IETF.RFC.`9110`.Status = .ok) -> TikTok.Business.Path {
         TikTok.Business.Path(
             TikTok.Business.API(sending: { _ in
-                HTTP.Router.Response(status: status, headers: [], content: body.utf8.map(Byte.init(bitPattern:)))
+                HTTP.Router.Response(status: status, headers: [], content: [Byte](utf8: body))
             })
         )
     }
@@ -89,7 +89,7 @@ extension `TikTok.Business.API Tests` {
 
     @Test
     func `an image is sent as a file beside its fields`() throws {
-        let file = HTTP.Body.Multipart.File(name: "a.png", content: "png".utf8.map(Byte.init(bitPattern:)))
+        let file = HTTP.Body.Multipart.File(name: "a.png", content: [Byte](utf8: "png"))
         let call = TikTok.Business.API.Call.file(.image(.ad(.upload(.init(imageFile: file, advertiserId: "7", imageSignature: "5289df737df57326fcdd22597afb1fac")))))
         let request = try TikTok.Business.API.router.request(for: call)
 

@@ -22,7 +22,7 @@
             let asked = Mutex<[HTTP.Router.Request]>([])
             let network = HTTP.Client.answered { request in
                 asked.withLock { $0.append(request) }
-                return HTTP.Router.Response(status: .ok, headers: [], content: #"{"code":0,"message":"OK"}"#.utf8.map(Byte.init(bitPattern:)))
+                return HTTP.Router.Response(status: .ok, headers: [], content: [Byte](utf8: #"{"code":0,"message":"OK"}"#))
             }
             let client = try token.map { try TikTok.Business.client(token: $0, over: network) } ?? TikTok.Business.client(over: network)
             try await ask(TikTok.Business.Path(TikTok.Business.API(over: client)))
@@ -40,7 +40,7 @@
             #expect(request.headers[TikTok.Business.Token.field].map(\.text) == ["token"])
             #expect(request.headers[.contentType].map(\.text) == ["application/json"])
             #expect(
-                Swift::String(decoding: (request.content ?? []).map(\.bitPattern), as: UTF8.self)
+                Swift::String(decoding: request.content ?? [], as: UTF8.self)
                     == #"{"advertiser_id":"7","campaign_ids":["1","2"],"operation_status":"DISABLE"}"#
             )
         }
@@ -67,7 +67,7 @@
 
             #expect(request.target.reference == "https://business-api.tiktok.com/open_api/v1.3/oauth2/access_token/")
             #expect(request.headers[TikTok.Business.Token.field].isEmpty)
-            #expect(Swift::String(decoding: (request.content ?? []).map(\.bitPattern), as: UTF8.self) == #"{"app_id":"1","auth_code":"c","secret":"s"}"#)
+            #expect(Swift::String(decoding: request.content ?? [], as: UTF8.self) == #"{"app_id":"1","auth_code":"c","secret":"s"}"#)
         }
     }
 #endif

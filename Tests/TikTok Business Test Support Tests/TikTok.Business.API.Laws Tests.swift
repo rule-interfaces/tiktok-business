@@ -10,7 +10,7 @@ extension `TikTok.Business.API.Laws Tests` {
         let call: TikTok.Business.API.Call = .campaign(.create(.init(advertiserId: "7", campaignName: "SDK-Campaign", objectiveType: "APP_PROMOTION")))
         let api = TikTok.Business.API(sending: { request in
             guard request.target.reference == "/open_api/v1.3/campaign/create/" else { return HTTP.Router.Response(status: .notFound) }
-            return HTTP.Router.Response(status: .ok, headers: [], content: #"{"code":0,"message":"OK","request_id":"r"}"#.utf8.map(Byte.init(bitPattern:)))
+            return HTTP.Router.Response(status: .ok, headers: [], content: [Byte](utf8: #"{"code":0,"message":"OK","request_id":"r"}"#))
         })
 
         #expect(try TikTok.Business.API.Laws.reads(call))

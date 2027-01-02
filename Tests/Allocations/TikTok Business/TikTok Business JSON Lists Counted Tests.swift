@@ -6,7 +6,7 @@
 
     extension Allocations {
         static var answering: TikTok.Business.API {
-            TikTok.Business.API(sending: { _ in HTTP.Router.Response(status: .ok, headers: [], content: "{}".utf8.map(Byte.init(bitPattern:))) })
+            TikTok.Business.API(sending: { _ in HTTP.Router.Response(status: .ok, headers: [], content: [Byte](utf8: "{}")) })
         }
 
         @Test
